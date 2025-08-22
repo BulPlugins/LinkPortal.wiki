@@ -1,0 +1,1 @@
+This is a addon for the plugin [BulMultiverse](https://github.com/BulPlugins/BulMultiverse). LinkPortal allow you to link nether or end portal to specific world. [Download page](https://www.spigotmc.org/resources/119396/)
