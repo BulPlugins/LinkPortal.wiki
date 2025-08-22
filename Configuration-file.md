@@ -1,4 +1,3 @@
-## Configuration file
 World names are case-sensitive, so if your world name is "World", you must set it in the config as "World", not "world".
 ```
 //If a nether portal is used in a world where a destination is not specified, will teleport to this default world
